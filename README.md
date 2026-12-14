@@ -9,7 +9,7 @@ An end-to-end data analysis project. **MySQL** is used to check, clean-check and
 
 **Overview page**
 
-![Overview page](images/01-overview.png)
+![Overview page](01-overview.png)
 
 **Stock detail page**
 
