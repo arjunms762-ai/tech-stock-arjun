@@ -77,7 +77,6 @@ tech-stock-arjun/
 1. Create the database and load the `stocks` table in MySQL.
 2. Run `sql/tech_stock_project_SQL.sql` in MySQL Workbench (it starts with `use stock_project;`).
 3. Open `powerbi/sql_bi_DA_project.pbix` in Power BI Desktop.
-4. To use the theme in another report: View -> Themes -> Browse for themes.
 
 ## Tools
 MySQL (views, CTEs, window functions), Power BI, DAX, dashboard design.
@@ -85,5 +84,4 @@ MySQL (views, CTEs, window functions), Power BI, DAX, dashboard design.
 ## Author
 Arjun Ms
 GitHub: https://github.com/arjunms762-ai
-LinkedIn: [your LinkedIn link]
-Portfolio: [your portfolio link]
+LinkedIn: 
