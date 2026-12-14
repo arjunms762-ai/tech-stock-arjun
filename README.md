@@ -13,7 +13,7 @@ An end-to-end data analysis project. **MySQL** is used to check, clean-check and
 
 **Stock detail page**
 
-![Stock detail page](images/02-stock-detail.png)
+![Stock detail page](02-stock-detail.png)
 
 ## Questions the project answers
 - Which stock performed best and worst over the period?
