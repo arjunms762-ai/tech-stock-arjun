@@ -47,7 +47,7 @@ Database: `stock_project` | Table: `stocks` (ticker, trade_date, high_price, low
 
 **SQL screenshot: total return and ranking**
 
-![SQL total return view](images/03-sql-total-return.png)
+![SQL total return view](03-sql-total-return.png)
 
 ## Step 2: Power BI (analysis and visuals)
 - The SQL results (total return, cumulative return, moving averages and volatility) are loaded into Power BI and related by ticker and date.
