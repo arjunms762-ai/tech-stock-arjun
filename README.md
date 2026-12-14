@@ -84,4 +84,4 @@ MySQL (views, CTEs, window functions), Power BI, DAX, dashboard design.
 ## Author
 Arjun Ms
 GitHub: https://github.com/arjunms762-ai
-LinkedIn: 
+LinkedIn: www.linkedin.com/in/arjun-ms-9463462a2
